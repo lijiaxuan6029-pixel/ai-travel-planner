@@ -1,0 +1,40 @@
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background-color: #f7f9fc;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+h1 { text-align: center; color: #2c3e50; }
+.subtitle { text-align: center; color: #7f8c8d; margin-bottom: 30px; }
+.form-card {
+  background: white; padding: 25px; border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05); margin-bottom: 20px;
+}
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: bold; }
+.form-group input, .form-group select {
+  width: 100%; padding: 10px; border: 1px solid #ddd;
+  border-radius: 6px; box-sizing: border-box;
+}
+.submit-btn {
+  width: 100%; padding: 12px; background: #3498db; color: white;
+  border: none; border-radius: 6px; font-size: 16px; cursor: pointer;
+  transition: background 0.3s;
+}
+.submit-btn:disabled { background: #95a5a6; cursor: not-allowed; }
+.submit-btn:hover:not(:disabled) { background: #2980b9; }
+.result-card {
+  background: white; padding: 25px; border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.day-card {
+  border-left: 3px solid #3498db; padding-left: 15px; margin-bottom: 20px;
+}
+.day-card h3 { color: #3498db; margin-top: 0; }
+.tips { background: #fff3cd; padding: 10px; border-radius: 6px; font-size: 14px; }
+.error-box { background: #f8d7da; color: #721c24; padding: 15px; border-radius: 6px; margin-bottom: 20px; }
